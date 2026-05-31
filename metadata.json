@@ -1,0 +1,6 @@
+{
+  "name": "Pasumi Fresh",
+  "description": "Authentic, live-cultured stone-ground South Indian batters featuring an interactive fermentation lab and step-scaled traditional recipes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

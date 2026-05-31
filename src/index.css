@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-vibrant-bg: #F4F9F4;
+  --color-vibrant-dark: #1A3C22;
+  --color-vibrant-primary: #2D5A27;
+  --color-vibrant-accent: #4CAF50;
+  --color-vibrant-border: #D4E2D4;
+  --color-vibrant-light: #E1EFE1;
+  --color-vibrant-sage: #94BA8B;
+
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, ui-serif, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Page body background match theme */
+body {
+  background-color: var(--color-vibrant-bg);
+  color: var(--color-vibrant-dark);
+}
